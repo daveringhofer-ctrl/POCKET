@@ -1,0 +1,82 @@
+/* ========== Farbthemen: Light & Dark ========== */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f7f5;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #eef3f0;
+  --surface-3: #e2e9e5;
+  --border: rgba(15, 40, 25, 0.08);
+  --text: #0f1a14;
+  --text-2: #4b5a52;
+  --text-3: #85938b;
+  --accent: #16a34a;
+  --accent-strong: #15803d;
+  --accent-soft: rgba(22, 163, 74, 0.12);
+  --accent-contrast: #ffffff;
+  --income: #16a34a;
+  --expense: #e11d48;
+  --warning: #d97706;
+  --danger: #dc2626;
+  --shadow: 0 1px 2px rgba(16, 40, 24, 0.04), 0 8px 24px rgba(16, 40, 24, 0.06);
+  --shadow-lg: 0 20px 50px rgba(16, 40, 24, 0.18);
+  --backdrop: rgba(8, 20, 12, 0.38);
+  --tabbar-bg: rgba(255, 255, 255, 0.82);
+
+  /* Finanzgraph */
+  --chart-up: #16a34a;
+  --chart-down: #e11d48;
+  --chart-grid: rgba(15, 40, 25, 0.07);
+  --chart-label: #85938b;
+
+  /* Spar-Kugel */
+  --orb-glass-1: rgba(255, 255, 255, 0.95);
+  --orb-glass-2: rgba(220, 238, 228, 0.55);
+  --orb-glass-3: rgba(170, 200, 185, 0.5);
+  --orb-rim: rgba(20, 60, 40, 0.22);
+  --orb-shadow: rgba(16, 40, 24, 0.14);
+  --liquid-1: #4ade80;
+  --liquid-2: #15803d;
+  --liquid-3: #86efac;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #070b09;
+  --bg-elevated: #111814;
+  --surface: #111814;
+  --surface-2: #18221c;
+  --surface-3: #223027;
+  --border: rgba(200, 255, 220, 0.08);
+  --text: #eef5f0;
+  --text-2: #a6b5ac;
+  --text-3: #6e7d74;
+  --accent: #22c55e;
+  --accent-strong: #4ade80;
+  --accent-soft: rgba(34, 197, 94, 0.16);
+  --accent-contrast: #04120a;
+  --income: #4ade80;
+  --expense: #fb7185;
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.55);
+  --backdrop: rgba(0, 0, 0, 0.6);
+  --tabbar-bg: rgba(14, 20, 17, 0.82);
+
+  --chart-up: #4ade80;
+  --chart-down: #fb7185;
+  --chart-grid: rgba(220, 255, 235, 0.07);
+  --chart-label: #6e7d74;
+
+  --orb-glass-1: rgba(255, 255, 255, 0.16);
+  --orb-glass-2: rgba(120, 200, 160, 0.07);
+  --orb-glass-3: rgba(120, 200, 160, 0.16);
+  --orb-rim: rgba(200, 255, 225, 0.25);
+  --orb-shadow: rgba(0, 0, 0, 0.5);
+  --liquid-1: #4ade80;
+  --liquid-2: #166534;
+  --liquid-3: #22c55e;
+}

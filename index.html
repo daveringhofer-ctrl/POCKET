@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pocket</title>
+  <meta name="description" content="Pocket – Personal Finance Manager">
+  <meta name="theme-color" content="#f4f7f5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Pocket">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+
+  <!-- Theme vor dem ersten Rendern setzen, damit nichts aufblitzt -->
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('pocket-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = saved === 'dark' || saved === 'light'
+        ? saved
+        : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <main id="main" class="main" tabindex="-1">
+      <div class="boot"><div class="boot__orb"></div></div>
+    </main>
+
+    <button id="fab" class="fab" type="button" aria-label="Neue Buchung">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+    </button>
+
+    <nav id="tabbar" class="tabbar" aria-label="Hauptnavigation"></nav>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

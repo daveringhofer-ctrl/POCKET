@@ -1,0 +1,57 @@
+/* ========== Responsive Anpassungen & Barrierefreiheit ========== */
+
+/* Kleine iPhones (SE, mini) */
+@media (max-width: 380px) {
+  .main { padding-left: 12px; padding-right: 12px; }
+  .page-title { font-size: 26px; }
+  .balance { font-size: 32px; }
+  .fchart__value { font-size: 27px; }
+  .kpis { grid-template-columns: repeat(2, 1fr); }
+  .grid-2 { grid-template-columns: 1fr; }
+  .icon-grid { grid-template-columns: repeat(6, 1fr); }
+  .stat-row { grid-auto-flow: row; grid-template-columns: 1fr 1fr; }
+  .chips--periods .chip { padding: 6px 8px; font-size: 12.5px; }
+  .fchart__zoom .icon-btn--sm { width: 28px; height: 28px; }
+}
+
+/* Tablets & Desktop: zentrierte App mit mehr Luft */
+@media (min-width: 700px) {
+  .main { padding-top: 28px; }
+  .tabbar {
+    left: 50%;
+    right: auto;
+    bottom: 16px;
+    transform: translateX(-50%);
+    width: 480px;
+    border-radius: 22px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-lg);
+    padding-bottom: 6px;
+  }
+  .fab { right: calc(50% - 300px); bottom: 100px; }
+  .sheet-backdrop { align-items: center; }
+  .sheet { border-radius: 26px; transform: translateY(30px) scale(0.98); opacity: 0; transition: transform 0.25s, opacity 0.25s; }
+  .sheet-backdrop.is-open .sheet { opacity: 1; }
+}
+
+/* Querformat auf dem iPhone */
+@media (orientation: landscape) and (max-height: 500px) {
+  .tabbar__item span { display: none; }
+  .fab { bottom: calc(env(safe-area-inset-bottom) + 64px); }
+}
+
+/* Weniger Bewegung gewünscht */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Standalone-PWA: Statusleiste berücksichtigen */
+@media (display-mode: standalone) {
+  .main { padding-top: calc(env(safe-area-inset-top) + 8px); }
+}
